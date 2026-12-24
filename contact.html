@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>在线解答 - 跑步</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container vertical-nav">
+
+  <header>
+    <h1>跑步 · 从第一步开始</h1>
+  </header>
+
+  <nav id="sidemenu">
+    <div class="title">跑步栏目</div>
+    <ul>
+      <li><a href="index.html">首页</a></li>
+      <li><a href="about.html">跑步的运动介绍及好处</a></li>
+      <li><a href="news.html">跑步注意事项 ▾</a>
+        <ul>
+          <li><a href="news.html#volume">跑量</a></li>
+          <li><a href="news.html#pace">配速</a></li>
+          <li><a href="news.html#state">状态</a></li>
+        </ul>
+      </li>
+      <li><a href="news-detail.html">跑步饮食</a></li>
+      <li><a href="contact.html" class="current">在线解答</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>在线解答的联系</h2>
+    <p>关于跑步的疑问，可以通过下面的方式联系。写清楚跑步基础、每周频次和遇到的问题，会更容易得到有用的回答。</p>
+    <p>邮箱:2093667150@qq.com<br>
+       咨询时间：工作日 9:00~18:00</p>
+
+    <form action="#" method="post">
+      <p><label for="name">称呼</label><input type="text" id="name" name="name" required></p>
+      <p><label for="email">邮箱</label><input type="email" id="email" name="email" required></p>
+      <p><label for="topic">问题类型</label>
+        <select id="topic" name="topic">
+          <option>跑量</option>
+          <option>配速</option>
+          <option>状态</option>
+          <option>饮食</option>
+        </select>
+      </p>
+      <p><label for="question">问题描述</label></p>
+      <p><textarea id="question" name="question" required></textarea></p>
+      <p><button type="submit">提交</button> <button type="reset">重置</button></p>
+    </form>
+
+    <p class="tip">静态表单演示，你提交不了</p>
+  </main>
+
+  <aside>
+    <h3>跑步提示</h3>
+    <p>· 跑量每周增加不超过 10%</p>
+    <p>· 配速以能正常说话为准</p>
+    <p>· 疲劳时及时调整或休息</p>
+
+    <h3>快速链接</h3>
+    <p><a href="about.html">跑步介绍</a></p>
+    <p><a href="news.html">注意事项</a></p>
+  </aside>
+
+  <footer>
+    <a href="#">↑ 返回顶部</a>
+    © 2026 跑步主题网站　｜　Web 编程基础课程作业
+  </footer>
+
+</div>
+</body>
+</html>

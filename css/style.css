@@ -1,0 +1,363 @@
+/* ============================================================
+   跑步主题网站 · 全站样式表
+   框架：页头 + 横排导航 + 主体/侧栏 + 页脚
+   内容为跑步
+   ============================================================ */
+
+/* ---------- 1 全站基础 ---------- */
+body { 
+   margin: 0;
+   font: 14px/1.8 "Microsoft YaHei", sans-serif;
+   color: #333; background: #EAF6FF;
+   }
+
+.container { 
+   width: 1000px;
+   margin: 0 auto;
+   background: #fff;
+    }
+/* ↑ 整站居中就靠 margin: 0 auto */
+
+
+
+/* ---------- 2 页头 ---------- */
+header { 
+   height: 110px; 
+   background: #7B5CFF;
+   color: #fff;
+    }
+header h1 { 
+   margin: 0;
+   padding: 30px 0 0 30px;
+   font-size: 24px;
+   letter-spacing: 2px;
+    }
+
+
+/* ---------- 3 导航：---------- */
+/* 3.1 一级：浮动纵向 */
+nav > ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: #9B85FF;
+}
+
+nav > ul::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+nav > ul > li {
+    float: left;
+    position: relative;
+}
+
+/* 3.3 二级：藏起来*/
+nav ul ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 150px;
+    background: #fff;
+    padding: 4px 0;
+    box-shadow: 0 6px 14px rgba(0,0,0,.18);
+    z-index: 10;
+}
+
+/* 3.4 显示 */
+nav > ul > li:hover > ul {
+    display: block;
+}
+
+/* 3.5 二级项竖排 + 文字配色 */
+nav ul ul li {
+    float: none;
+}
+
+nav ul ul li a {
+    display: block;
+    height: 36px;
+    line-height: 36px;
+    padding: 0 16px;
+    color: #333;
+    text-decoration: none;
+}
+
+nav ul ul li a:hover {
+    background: #EAF6FF;
+    color: #4B3BA8;
+}
+
+/* ---------- 4 主体两列 ---------- */
+main {
+    float: left;
+    width: 620px;
+    padding: 20px;
+}
+
+aside {
+    float: right;
+    width: 240px;
+    padding: 20px;
+    background: #F3F9FF;
+    min-height: 420px;
+}   /* 让侧栏色块不至于太短 */
+
+main h2 {
+    color: #4B3BA8;
+    font-size: 20px;
+    margin: 0 0 12px;
+}
+
+main h2:first-child {
+    margin-top: 0;
+}
+
+main h2:not(:first-child) {
+    margin-top: 22px;
+}
+
+main h3 {
+    color: #4B3BA8;
+    font-size: 16px;
+    margin: 18px 0 8px;
+}
+
+main p {
+    margin: 0 0 12px;
+}
+
+/* 4.4 正文里的表格 */
+main table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 18px;
+    font-size: 14px;
+}
+
+main caption {
+    text-align: left;
+    font-weight: bold;
+    color: #4B3BA8;
+    margin-bottom: 6px;
+}
+
+main th,
+main td {
+    border: 1px solid #D6E4F0;
+    padding: 8px 10px;
+    text-align: left;
+}
+
+main thead th {
+    background: #EAF6FF;
+    color: #4B3BA8;
+}
+
+main tbody tr:nth-child(even) {  /* 斑马纹 */
+    background: #FAFCFF;
+}
+
+main img {
+    max-width: 420px;
+    display: block;
+    margin: 12px 0;
+}
+
+/* 4.3 正文里的列表：去掉默认缩进，做出"提示列表"的样子 */
+.news-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.news-list li {
+    border-bottom: 1px dashed #D6E4F0;
+    padding: 10px 0;
+}
+
+.news-list li span {
+    float: right;
+    color: #999;
+    font-size: 12px;
+}
+
+/* ---------- 5 侧栏 ---------- */
+aside h3 {
+    color: #4B3BA8;
+    font-size: 15px;
+    margin: 16px 0 8px;
+}
+
+aside h3:first-child {
+    margin-top: 0;
+}
+
+aside p {
+    margin: 0 0 6px;
+    font-size: 13px;
+}
+
+aside a {
+    color: #4B3BA8;
+    text-decoration: none;
+}
+
+aside a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- 6 在线解答表单 ---------- */
+form {
+    margin-top: 12px;
+}
+
+form p {
+    margin: 0 0 10px;
+}
+
+label {
+    display: inline-block;
+    width: 70px;
+}
+
+input, select, textarea {
+    padding: 6px 8px;
+    border: 1px solid #C9D8EE;
+    border-radius: 4px;
+    font: inherit;
+}
+
+textarea {
+    width: 100%;
+    height: 90px;
+    vertical-align: top;
+}
+
+button {
+    padding: 8px 18px;
+    background: #7B5CFF;
+    color: #fff;
+    border: 0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4B3BA8;
+}
+
+.tip {
+    color: #6B5BB5;
+    background: #F3F9FF;
+    padding: 8px 12px;
+    border-left: 3px solid #7B5CFF;
+}
+
+/* ---------- 7 页脚：清浮动，确保在最底下 ---------- */
+footer {
+    clear: both;
+    background: #4B3BA8;
+    color: #EAF6FF;
+    text-align: center;
+    padding: 16px;
+}
+
+footer a {
+    color: #D9CCFF;
+    text-decoration: none;
+    margin-right: 12px;
+}
+
+/* ---------- 8 首页纵向栏目   111.html ---------- */
+.vertical-nav #sidemenu {
+    float: left;
+    width: 200px;
+    margin: 20px 16px 20px 0;
+    background: #fff;
+    border: 1px solid #D6E4F0;
+}
+
+.vertical-nav #sidemenu .title {
+    background: #7B5CFF;
+    color: #fff;
+    padding: 10px 14px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.vertical-nav #sidemenu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: #fff;
+}
+
+.vertical-nav #sidemenu li {
+    float: none;
+    position: relative;
+    border-bottom: 1px solid #EAF6FF;
+}
+
+.vertical-nav #sidemenu li a {
+    display: block;
+    height: auto;
+    line-height: 1.8;
+    padding: 10px 14px;
+    color: #333;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.vertical-nav #sidemenu li a:hover {
+    background: #EAF6FF;
+    color: #4B3BA8;
+}
+
+.vertical-nav #sidemenu li a.current {
+    background: #F3F9FF;
+    color: #4B3BA8;
+    font-weight: bold;
+}
+
+.vertical-nav #sidemenu ul ul {
+    display: none;
+    position: absolute;
+    left: 200px;
+    top: 0;
+    width: 150px;
+    padding: 4px 0;
+    background: #fff;
+    border: 1px solid #D6E4F0;
+    box-shadow: 0 6px 14px rgba(0,0,0,.12);
+    z-index: 10;
+}
+
+.vertical-nav #sidemenu li:hover > ul {
+    display: block;
+}
+
+.vertical-nav #sidemenu ul ul li a {
+    font-size: 13px;
+    color: #666;
+    padding: 8px 14px;
+}
+
+.vertical-nav #sidemenu video {
+    display: block;
+    width: 100%;
+    margin-top: 12px;
+}
+
+.vertical-nav main {
+    width: 470px;
+}
+
+.vertical-nav aside {
+    width: 210px;
+}
+
+
